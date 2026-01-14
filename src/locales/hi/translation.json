@@ -1,0 +1,9 @@
+{
+    "welcome": "स्वागत है",
+    "login": "लॉगिन",
+    "logout": "लॉगआउट",
+    "helloUser": "नमस्ते {{name}}",
+    "sidebarHeading": " राष्ट्रीय स्वयंसेवक संघ",
+    "sidebarSubHeading": "एडमिन कंसोल",
+    "overview":"विवरण"
+}

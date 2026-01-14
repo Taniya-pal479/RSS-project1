@@ -7,6 +7,7 @@ const Dashboard = () => {
   // 1. Get Current Language from Global State
   const { currentLanguage } = useAppSelector((state) => state.ui);
   
+  
   // 2. Select Dictionary (Fallback to English if missing)
   const t = uiTranslations[currentLanguage] || uiTranslations['en'];
 
